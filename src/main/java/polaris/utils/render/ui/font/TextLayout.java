@@ -1,0 +1,41 @@
+package polaris.utils.render.ui.font;
+
+import java.util.List;
+import polaris.utils.render.ui.font.GlyphAtlasPage;
+import polaris.utils.render.ui.font.LayoutGlyph;
+
+final class TextLayout {
+    static final TextLayout EMPTY = new TextLayout(List.of(), 0.0f, 0.0f);
+    private final List<Page> pages;
+    private final float width;
+    private final float height;
+
+    TextLayout(List<Page> pages, float width, float height) {
+        this.pages = List.copyOf(pages);
+        this.width = width;
+        this.height = height;
+    }
+
+    List<Page> pages() {
+        return this.pages;
+    }
+
+    float width() {
+        return this.width;
+    }
+
+    float height() {
+        return this.height;
+    }
+
+    boolean empty() {
+        return this.pages.isEmpty();
+    }
+
+    record Page(GlyphAtlasPage page, List<LayoutGlyph> glyphs) {
+        Page {
+            glyphs = List.copyOf(glyphs);
+        }
+    }
+}
+

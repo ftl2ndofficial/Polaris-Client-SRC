@@ -1,0 +1,17 @@
+package polaris.api.events.impl;
+
+import polaris.api.events.CancellableEvent;
+
+public final class SwingDurationEvent
+extends CancellableEvent {
+    private float animation = 1.0f;
+
+    public float getAnimation() {
+        return this.animation;
+    }
+
+    public void setAnimation(float animation) {
+        this.animation = animation;
+    }
+}
+

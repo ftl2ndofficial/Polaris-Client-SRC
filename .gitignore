@@ -1,0 +1,22 @@
+# Gradle files
+.gradle/
+build/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+bin/
+
+# Operating System files
+Thumbs.db
+Desktop.ini
+
+# Fabric / Minecraft run files
+run/
+.remapped/
