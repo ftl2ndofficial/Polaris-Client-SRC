@@ -1,0 +1,15 @@
+{
+  "id": 139,
+  "type": "graffiti",
+  "name": "Граффити - Doble R",
+  "description": "",
+  "image_url": "/uploads/cosmetics/cosmetic-1785143565704-24504902.webp",
+  "model_url": null,
+  "web_model_url": null,
+  "web_model_settings": null,
+  "price": 49,
+  "is_active": 1,
+  "created_at": "2026-07-27T09:12:45.000Z",
+  "is_new": 1,
+  "expires_at": null
+}

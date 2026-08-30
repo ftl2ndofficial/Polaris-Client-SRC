@@ -1,0 +1,15 @@
+{
+  "id": 128,
+  "type": "graffiti",
+  "name": "Граффити - 67",
+  "description": "",
+  "image_url": "/uploads/cosmetics/cosmetic-1783882603163-702760587.png",
+  "model_url": null,
+  "web_model_url": null,
+  "web_model_settings": null,
+  "price": 67,
+  "is_active": 1,
+  "created_at": "2026-07-12T18:56:43.000Z",
+  "is_new": 1,
+  "expires_at": null
+}

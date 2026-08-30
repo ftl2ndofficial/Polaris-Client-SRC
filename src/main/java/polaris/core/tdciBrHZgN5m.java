@@ -1,0 +1,50 @@
+package polaris.core;
+import polaris.module.misc.auction.*;
+import polaris.module.misc.auction.AuctionItem;
+import polaris.module.misc.auction.AuctionCategory;
+
+import polaris.module.Module;
+import polaris.event.Event;
+import polaris.setting.Setting;
+
+
+import polaris.module.*;
+import polaris.module.combat.*;
+import polaris.module.movement.*;
+import polaris.module.visual.*;
+import polaris.module.player.*;
+import polaris.module.misc.*;
+import polaris.setting.*;
+import polaris.gui.*;
+import polaris.event.*;
+import polaris.render.*;
+import polaris.manager.*;
+import polaris.util.*;
+import polaris.core.*;
+
+
+// $VF: synthetic class
+public final class tdciBrHZgN5m {
+   public static int kxYaPZWZN8lh;
+   public static boolean NTG7tDD;
+   public static int SXww9pEswfL;
+
+   public tdciBrHZgN5m() {
+   }
+
+   public static float WJxmRtUKaCT(int var0, float var1, byte var2) {
+      return 0.0F;
+   }
+
+   public static int UylAIj(double var0) {
+      return ~1 & 0;
+   }
+
+   public static int AWIyat(double var0, float var2) {
+      return ~1 & 0;
+   }
+
+   public static double TTjTMyqX(int var0, double var1) {
+      return 0.0;
+   }
+}

@@ -1,0 +1,15 @@
+{
+  "id": 130,
+  "type": "cape",
+  "name": "Плащ - Ягуар V2",
+  "description": "Уникальная косметика от ютубера Ягуар",
+  "image_url": "/uploads/cosmetics/cosmetic-1785119486100-162522651.png",
+  "model_url": "/uploads/cosmetics/models/model-1785119486098-48102233.json",
+  "web_model_url": null,
+  "web_model_settings": null,
+  "price": 149,
+  "is_active": 1,
+  "created_at": "2026-07-27T02:31:26.000Z",
+  "is_new": 1,
+  "expires_at": null
+}

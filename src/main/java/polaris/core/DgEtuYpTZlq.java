@@ -1,0 +1,79 @@
+package polaris.core;
+import polaris.module.misc.auction.*;
+import polaris.module.misc.auction.AuctionItem;
+import polaris.module.misc.auction.AuctionCategory;
+
+import polaris.module.Module;
+import polaris.event.Event;
+import polaris.setting.Setting;
+
+
+import polaris.module.*;
+import polaris.module.combat.*;
+import polaris.module.movement.*;
+import polaris.module.visual.*;
+import polaris.module.player.*;
+import polaris.module.misc.*;
+import polaris.setting.*;
+import polaris.gui.*;
+import polaris.event.*;
+import polaris.render.*;
+import polaris.manager.*;
+import polaris.util.*;
+import polaris.core.*;
+
+
+import net.minecraft.util.PlayerInput;
+
+@VaQXV
+@nGBvL
+@SRt3sbY
+@esYAbDw
+@dtp3NYrM8Z
+public class DgEtuYpTZlq extends gFrlt9SkbfghUUHL {
+   public PlayerInput input;
+
+   public DgEtuYpTZlq(PlayerInput var1) {
+      this.input = var1;
+   }
+
+   public void setInput(PlayerInput var1) {
+      this.input = var1;
+   }
+
+   public PlayerInput getInput() {
+      return this.input;
+   }
+
+   public void setDirectionalLow(boolean var1, boolean var2, boolean var3, boolean var4) {
+      this.input = new PlayerInput(var1, var2, var3, var4, this.input.jump(), this.input.sneak(), this.input.sprint());
+   }
+
+   public void setJumping(boolean var1) {
+      this.input = new PlayerInput(
+         this.input.forward(), this.input.backward(), this.input.left(), this.input.right(), var1, this.input.sneak(), this.input.sprint()
+      );
+   }
+
+   public int forward() {
+      return this.input.forward() ? 1 : (this.input.backward() ? -1 : 0);
+   }
+
+   public void setSprinting(boolean var1) {
+      this.input = new PlayerInput(
+         this.input.forward(), this.input.backward(), this.input.left(), this.input.right(), this.input.jump(), this.input.sneak(), var1
+      );
+   }
+
+   public float sideways() {
+      return this.input.left() ? 1.0F : (this.input.right() ? -1.0F : 0.0F);
+   }
+
+   public void setDirectional(boolean var1, boolean var2, boolean var3, boolean var4, boolean var5, boolean var6, boolean var7) {
+      this.input = new PlayerInput(var1, var2, var3, var4, var7, var5, var6);
+   }
+
+   public void inputNone() {
+      this.input = new PlayerInput(false, false, false, false, false, false, false);
+   }
+}

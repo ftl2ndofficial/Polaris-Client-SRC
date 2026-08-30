@@ -1,0 +1,15 @@
+{
+  "id": 136,
+  "type": "wings",
+  "name": "Крылья - Ягуар",
+  "description": "Уникальная косметика от ютубера Ягуар",
+  "image_url": "/uploads/cosmetics/cosmetic-1785119533381-673100528.png",
+  "model_url": "/uploads/cosmetics/models/model-1785119533378-144389255.json",
+  "web_model_url": null,
+  "web_model_settings": null,
+  "price": 349,
+  "is_active": 1,
+  "created_at": "2026-07-27T02:32:13.000Z",
+  "is_new": 1,
+  "expires_at": null
+}

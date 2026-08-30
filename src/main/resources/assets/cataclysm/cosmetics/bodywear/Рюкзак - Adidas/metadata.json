@@ -1,0 +1,15 @@
+{
+  "id": 38,
+  "type": "bodywear",
+  "name": "Рюкзак - Adidas",
+  "description": "",
+  "image_url": "/uploads/cosmetics/cosmetic-1773848294768-999930425.png",
+  "model_url": "/uploads/cosmetics/models/model-1773848294740-355357820.json",
+  "web_model_url": null,
+  "web_model_settings": null,
+  "price": 59,
+  "is_active": 1,
+  "created_at": "2026-03-18T15:38:14.000Z",
+  "is_new": 0,
+  "expires_at": null
+}

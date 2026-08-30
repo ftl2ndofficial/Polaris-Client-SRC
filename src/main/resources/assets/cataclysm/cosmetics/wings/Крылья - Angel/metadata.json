@@ -1,0 +1,15 @@
+{
+  "id": 61,
+  "type": "wings",
+  "name": "Крылья - Angel",
+  "description": "",
+  "image_url": "/uploads/cosmetics/cosmetic-1773849799116-930950975.png",
+  "model_url": "/uploads/cosmetics/models/model-1773849799110-536750191.json",
+  "web_model_url": null,
+  "web_model_settings": null,
+  "price": 219,
+  "is_active": 1,
+  "created_at": "2026-03-18T16:03:19.000Z",
+  "is_new": 0,
+  "expires_at": null
+}

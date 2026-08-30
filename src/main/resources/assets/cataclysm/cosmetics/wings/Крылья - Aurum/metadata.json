@@ -1,0 +1,15 @@
+{
+  "id": 25,
+  "type": "wings",
+  "name": "Крылья - Aurum",
+  "description": "",
+  "image_url": "/uploads/cosmetics/cosmetic-1772739891901-128954255.png",
+  "model_url": "/uploads/cosmetics/models/model-1772764372271-315739141.json",
+  "web_model_url": "/uploads/cosmetics/web-models/webmodel-1772739891902-462313268.glb",
+  "web_model_settings": null,
+  "price": 149,
+  "is_active": 1,
+  "created_at": "2026-03-05T00:44:20.000Z",
+  "is_new": 0,
+  "expires_at": null
+}

@@ -1,0 +1,15 @@
+{
+  "id": 53,
+  "type": "hat",
+  "name": "Шапка - Pepe",
+  "description": "",
+  "image_url": "/uploads/cosmetics/cosmetic-1773849607435-328602047.png",
+  "model_url": "/uploads/cosmetics/models/model-1773849607363-748231624.json",
+  "web_model_url": null,
+  "web_model_settings": null,
+  "price": 79,
+  "is_active": 1,
+  "created_at": "2026-03-18T16:00:07.000Z",
+  "is_new": 0,
+  "expires_at": null
+}
